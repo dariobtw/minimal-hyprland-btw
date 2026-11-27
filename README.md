@@ -16,7 +16,7 @@ My personal minimal Linux dotfiles: Hyprland (Lua config), foot, Neovim, waybar,
 ## Install
 
 ```sh
-git clone https://github.com/USERNAME/minimal-hyprland-btw.git
+git clone https://github.com/dariobtw/minimal-hyprland-btw.git
 cd minimal-hyprland-btw
 
 # Back up your existing configs first, then copy/symlink the ones you want:
