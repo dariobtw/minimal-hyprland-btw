@@ -1,6 +1,6 @@
 # minimal-hyprland-btw
 
-My personal minimal Linux dotfiles: Hyprland (Lua config), foot, Neovim, waybar, wofi, plus a collection of wallpapers.
+A more cleaned up version of Hyprland (make sure to change monitor res and refresh rate if necessary)
 
 ## Contents
 
@@ -30,3 +30,5 @@ cp -r walls/. ~/walls/
 The Hyprland config is written in Lua (`hyprland.lua`) and requires a Lua config loader for Hyprland (e.g. [hyprlua](https://github.com/hyprland-community/hyprlua)).
 
 Neovim plugins are managed by [lazy.nvim](https://github.com/folke/lazy.nvim) and will bootstrap on first launch.
+
+# NOTE: This is NOT my main Nvim config and i only use this config on spare machines. Use it wherever you want
