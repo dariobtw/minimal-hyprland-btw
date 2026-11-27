@@ -1,0 +1,85 @@
+{
+    "layer": "top", // Waybar at top layer
+    "position": "top", // Waybar position (top|bottom|left|right)
+    "height": 30, // Waybar height (to be removed for auto height)
+    "spacing": 4, // Gaps between modules (4px)
+    "modules-left": [
+        "hyprland/workspaces",
+        // "hyprland/window",
+        "custom/spotify"
+    ],
+    "modules-center": [],
+    "modules-right": [
+        "network",
+        "pulseaudio",
+        "cpu",
+        "memory",
+        "clock",
+        "tray"
+    ],
+    "hyprland/workspaces": {
+        "disable-scroll": true,
+        "all-outputs": true,
+        "warp-on-scroll": false,
+        "format": "{name}",
+        //      "persistent-workspaces": {
+        //           "*": 9
+        //        }
+    },
+    "hyprland/window": {
+        "max-length": 40,
+        "seperate-outputs": false
+    },
+    "custom/spotify": {
+        "exec": "playerctl -p spotify metadata --format '{\"text\":\"{{ artist }} - {{ title }}\"}'",
+        "interval": 1,
+        "return-type": "json",
+        "max-length": 40,
+        "format": "{}",
+        "format-disconnected": "Disconnected - Spotify",
+        "on-click": "playerctl -p spotify play-pause",
+        "on-click-right": "playerctl -p spotify next",
+        "escape": true
+    },
+    "tray": {
+        "icon-size": 21,
+        "spacing": 10
+    },
+    "clock": {
+        "format": "{:%a, %b %d - %H:%M}",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><big>{calendar}</big></tt>"
+    },
+    "cpu": {
+        "format": "CPU: {usage}%",
+        "tooltip": false
+    },
+    "custom/sep": {
+        "format": "|",
+        "tooltip": false,
+        "interval": 0
+    },
+    "memory": {
+        "format": "Mem: {used}GiB"
+    },
+    "network": {
+        "format-wifi": "Online {signalStrength}%",
+        "format-ethernet": "Eth ~ {ipaddr}/{cidr}",
+        "tooltip-format": "{gwaddr} - {ipaddr}",
+        "format-disconnected": "Offline"
+    },
+    "pulseaudio": {
+        "format": "Vol: {volume}%",
+        "format-bluetooth": "Vol: {volume}% {icon}",
+        "format-bluetooth-muted": "Muted {icon}",
+        "format-muted": "Muted",
+        "format-icons": {
+            "headphone": "",
+            "default": [
+                "",
+                "",
+                ""
+            ]
+        },
+        "on-click": "pavucontrol"
+    }
+}

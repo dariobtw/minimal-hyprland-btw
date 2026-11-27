@@ -1,0 +1,58 @@
+* {
+  font-family: "Iosevka Nerd Font Propo", monospace;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+window {
+  margin: 0px;
+  border: 2px solid #538ce5;
+  border-radius: 0px;
+  background-color: #090909;
+  font-family: Iosevka Nerd Font Propo;
+  font-size: 14px;
+}
+
+#input {
+  margin: 5px;
+  border: 1px solid #49a2fa;
+  color: #d8e0e3;
+  background-color: #090909;
+}
+
+#input image {
+  color: #d8e0e3;
+}
+
+#inner-box {
+  margin: 5px;
+  border: none;
+  background-color: #090909;
+}
+
+#outer-box {
+  margin: 5px;
+  border: none;
+  background-color: #090909;
+}
+
+#scroll {
+  margin: 0px;
+  border: none;
+}
+
+#text {
+  margin: 5px;
+  border: none;
+  color: #d8e0e3;
+}
+
+#entry:selected {
+  background-color: #626565;
+  font-weight: normal;
+}
+
+#text:selected {
+  background-color: #626767;
+  font-weight: normal;
+}
